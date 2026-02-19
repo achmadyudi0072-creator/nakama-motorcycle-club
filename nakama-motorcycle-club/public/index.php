@@ -1,0 +1,2 @@
+<?php
+echo "NAKAMA MOTORCYCLE CLUB — BUILD OK";
